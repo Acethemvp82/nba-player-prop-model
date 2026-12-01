@@ -1,0 +1,146 @@
+{
+  "day": "2026-11-30",
+  "retrieved_at": "2026-12-01T04:37:51.093562+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401910061",
+      "homeTeam": {
+        "teamTricode": "CHA"
+      },
+      "awayTeam": {
+        "teamTricode": "WSH"
+      },
+      "espnTeamIds": {
+        "home": "30",
+        "away": "27"
+      },
+      "gameTimeUTC": "2026-12-01T00:00Z",
+      "homeScore": 115,
+      "awayScore": 103,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910062",
+      "homeTeam": {
+        "teamTricode": "DET"
+      },
+      "awayTeam": {
+        "teamTricode": "DEN"
+      },
+      "espnTeamIds": {
+        "home": "8",
+        "away": "7"
+      },
+      "gameTimeUTC": "2026-12-01T00:00Z",
+      "homeScore": 112,
+      "awayScore": 99,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910063",
+      "homeTeam": {
+        "teamTricode": "BKN"
+      },
+      "awayTeam": {
+        "teamTricode": "OKC"
+      },
+      "espnTeamIds": {
+        "home": "17",
+        "away": "25"
+      },
+      "gameTimeUTC": "2026-12-01T00:30Z",
+      "homeScore": 101,
+      "awayScore": 109,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910064",
+      "homeTeam": {
+        "teamTricode": "HOU"
+      },
+      "awayTeam": {
+        "teamTricode": "LAL"
+      },
+      "espnTeamIds": {
+        "home": "10",
+        "away": "13"
+      },
+      "gameTimeUTC": "2026-12-01T00:30Z",
+      "homeScore": 110,
+      "awayScore": 105,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910065",
+      "homeTeam": {
+        "teamTricode": "DAL"
+      },
+      "awayTeam": {
+        "teamTricode": "BOS"
+      },
+      "espnTeamIds": {
+        "home": "6",
+        "away": "2"
+      },
+      "gameTimeUTC": "2026-12-01T01:00Z",
+      "homeScore": 101,
+      "awayScore": 125,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910066",
+      "homeTeam": {
+        "teamTricode": "MIL"
+      },
+      "awayTeam": {
+        "teamTricode": "SAS"
+      },
+      "espnTeamIds": {
+        "home": "15",
+        "away": "24"
+      },
+      "gameTimeUTC": "2026-12-01T01:00Z",
+      "homeScore": 132,
+      "awayScore": 125,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910067",
+      "homeTeam": {
+        "teamTricode": "SAC"
+      },
+      "awayTeam": {
+        "teamTricode": "NOP"
+      },
+      "espnTeamIds": {
+        "home": "23",
+        "away": "3"
+      },
+      "gameTimeUTC": "2026-12-01T03:00Z",
+      "homeScore": 58,
+      "awayScore": 71,
+      "espnCompleted": false,
+      "gameStatusText": "In Progress",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}
