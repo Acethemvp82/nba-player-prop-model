@@ -1,0 +1,86 @@
+{
+  "day": "2026-12-07",
+  "retrieved_at": "2026-12-08T03:28:25.678033+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401937103",
+      "homeTeam": {
+        "teamTricode": "IND"
+      },
+      "awayTeam": {
+        "teamTricode": "MIA"
+      },
+      "espnTeamIds": {
+        "home": "11",
+        "away": "14"
+      },
+      "gameTimeUTC": "2026-12-08T00:00Z",
+      "homeScore": 138,
+      "awayScore": 110,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401937104",
+      "homeTeam": {
+        "teamTricode": "TOR"
+      },
+      "awayTeam": {
+        "teamTricode": "CHA"
+      },
+      "espnTeamIds": {
+        "home": "28",
+        "away": "30"
+      },
+      "gameTimeUTC": "2026-12-08T00:30Z",
+      "homeScore": 117,
+      "awayScore": 111,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401937105",
+      "homeTeam": {
+        "teamTricode": "CHI"
+      },
+      "awayTeam": {
+        "teamTricode": "BKN"
+      },
+      "espnTeamIds": {
+        "home": "4",
+        "away": "17"
+      },
+      "gameTimeUTC": "2026-12-08T01:00Z",
+      "homeScore": 91,
+      "awayScore": 118,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401937106",
+      "homeTeam": {
+        "teamTricode": "NOP"
+      },
+      "awayTeam": {
+        "teamTricode": "GSW"
+      },
+      "espnTeamIds": {
+        "home": "3",
+        "away": "9"
+      },
+      "gameTimeUTC": "2026-12-08T01:00Z",
+      "homeScore": 114,
+      "awayScore": 110,
+      "espnCompleted": false,
+      "gameStatusText": "In Progress",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}
