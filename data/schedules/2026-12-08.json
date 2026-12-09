@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-08",
+  "retrieved_at": "2026-12-09T00:39:06.800296+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401937079",
+      "homeTeam": {
+        "teamTricode": "ATL"
+      },
+      "awayTeam": {
+        "teamTricode": "BOS"
+      },
+      "espnTeamIds": {
+        "home": "1",
+        "away": "2"
+      },
+      "gameTimeUTC": "2026-12-09T00:00Z",
+      "homeScore": 23,
+      "awayScore": 32,
+      "espnCompleted": false,
+      "gameStatusText": "End of Period",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401937080",
+      "homeTeam": {
+        "teamTricode": "MEM"
+      },
+      "awayTeam": {
+        "teamTricode": "SAS"
+      },
+      "espnTeamIds": {
+        "home": "29",
+        "away": "24"
+      },
+      "gameTimeUTC": "2026-12-09T02:30Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}
