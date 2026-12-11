@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-11",
+  "retrieved_at": "2026-12-11T07:04:42.315500+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401909456",
+      "homeTeam": {
+        "teamTricode": "BOS"
+      },
+      "awayTeam": {
+        "teamTricode": "SAS"
+      },
+      "espnTeamIds": {
+        "home": "2",
+        "away": "24"
+      },
+      "gameTimeUTC": "2026-12-12T01:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}
