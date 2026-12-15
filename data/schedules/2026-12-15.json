@@ -1,0 +1,46 @@
+{
+  "day": "2026-12-15",
+  "retrieved_at": "2026-12-15T11:21:04.251857+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401910115",
+      "homeTeam": {
+        "teamTricode": "CLE"
+      },
+      "awayTeam": {
+        "teamTricode": "SAS"
+      },
+      "espnTeamIds": {
+        "home": "5",
+        "away": "24"
+      },
+      "gameTimeUTC": "2026-12-16T01:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910116",
+      "homeTeam": {
+        "teamTricode": "POR"
+      },
+      "awayTeam": {
+        "teamTricode": "DEN"
+      },
+      "espnTeamIds": {
+        "home": "22",
+        "away": "7"
+      },
+      "gameTimeUTC": "2026-12-16T04:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}

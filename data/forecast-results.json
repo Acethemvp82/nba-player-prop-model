@@ -1,6 +1,6 @@
 {
   "grading_version": 2,
-  "updated_at": "2026-12-14T04:58:59.657066+00:00",
+  "updated_at": "2026-12-15T11:21:04.251857+00:00",
   "final_events": [
     "401909093",
     "401909094",
@@ -310,7 +310,7 @@
     "401937101",
     "401937102"
   ],
-  "frozen_forecasts": 28404,
+  "frozen_forecasts": 28608,
   "results": [
     {
       "player_id": "espn:4701233",
