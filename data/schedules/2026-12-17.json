@@ -1,0 +1,66 @@
+{
+  "day": "2026-12-17",
+  "retrieved_at": "2026-12-17T18:57:25.953336+00:00",
+  "games": [
+    {
+      "gameId": null,
+      "espnEventId": "401910130",
+      "homeTeam": {
+        "teamTricode": "IND"
+      },
+      "awayTeam": {
+        "teamTricode": "POR"
+      },
+      "espnTeamIds": {
+        "home": "11",
+        "away": "22"
+      },
+      "gameTimeUTC": "2026-12-18T00:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910131",
+      "homeTeam": {
+        "teamTricode": "PHI"
+      },
+      "awayTeam": {
+        "teamTricode": "DAL"
+      },
+      "espnTeamIds": {
+        "home": "20",
+        "away": "6"
+      },
+      "gameTimeUTC": "2026-12-18T00:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    },
+    {
+      "gameId": null,
+      "espnEventId": "401910132",
+      "homeTeam": {
+        "teamTricode": "DEN"
+      },
+      "awayTeam": {
+        "teamTricode": "ATL"
+      },
+      "espnTeamIds": {
+        "home": "7",
+        "away": "1"
+      },
+      "gameTimeUTC": "2026-12-18T02:00Z",
+      "homeScore": 0,
+      "awayScore": 0,
+      "espnCompleted": false,
+      "gameStatusText": "Scheduled",
+      "source": "ESPN schedule fallback"
+    }
+  ]
+}
