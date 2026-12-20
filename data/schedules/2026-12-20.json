@@ -1,6 +1,6 @@
 {
   "day": "2026-12-20",
-  "retrieved_at": "2026-12-20T18:15:52.488812+00:00",
+  "retrieved_at": "2026-12-20T22:16:36.821430+00:00",
   "games": [
     {
       "gameId": null,
@@ -16,10 +16,10 @@
         "away": "27"
       },
       "gameTimeUTC": "2026-12-20T20:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 95,
+      "awayScore": 86,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
@@ -36,10 +36,10 @@
         "away": "10"
       },
       "gameTimeUTC": "2026-12-20T20:30Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 68,
+      "awayScore": 76,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
@@ -56,10 +56,10 @@
         "away": "21"
       },
       "gameTimeUTC": "2026-12-20T21:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 49,
+      "awayScore": 48,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "Halftime",
       "source": "ESPN schedule fallback"
     },
     {
