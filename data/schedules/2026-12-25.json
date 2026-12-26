@@ -1,6 +1,6 @@
 {
   "day": "2026-12-25",
-  "retrieved_at": "2026-12-25T19:44:33.359226+00:00",
+  "retrieved_at": "2026-12-26T02:14:24.591355+00:00",
   "games": [
     {
       "gameId": null,
@@ -16,10 +16,10 @@
         "away": "24"
       },
       "gameTimeUTC": "2026-12-25T17:00Z",
-      "homeScore": 84,
-      "awayScore": 90,
-      "espnCompleted": false,
-      "gameStatusText": "In Progress",
+      "homeScore": 91,
+      "awayScore": 93,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
       "source": "ESPN schedule fallback"
     },
     {
@@ -36,10 +36,10 @@
         "away": "14"
       },
       "gameTimeUTC": "2026-12-25T19:30Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "homeScore": 131,
+      "awayScore": 85,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
       "source": "ESPN schedule fallback"
     },
     {
@@ -56,10 +56,10 @@
         "away": "20"
       },
       "gameTimeUTC": "2026-12-25T22:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "homeScore": 104,
+      "awayScore": 126,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
       "source": "ESPN schedule fallback"
     },
     {
@@ -76,10 +76,10 @@
         "away": "25"
       },
       "gameTimeUTC": "2026-12-26T01:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 56,
+      "awayScore": 52,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "Halftime",
       "source": "ESPN schedule fallback"
     },
     {
