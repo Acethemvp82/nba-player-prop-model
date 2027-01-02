@@ -1,6 +1,6 @@
 {
   "day": "2027-01-01",
-  "retrieved_at": "2027-01-01T21:16:38.904521+00:00",
+  "retrieved_at": "2027-01-02T02:38:41.192265+00:00",
   "games": [
     {
       "gameId": null,
@@ -16,10 +16,10 @@
         "away": "24"
       },
       "gameTimeUTC": "2027-01-01T22:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
-      "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "homeScore": 101,
+      "awayScore": 120,
+      "espnCompleted": true,
+      "gameStatusText": "Final",
       "source": "ESPN schedule fallback"
     },
     {
@@ -36,10 +36,10 @@
         "away": "19"
       },
       "gameTimeUTC": "2027-01-02T00:30Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 102,
+      "awayScore": 93,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
@@ -56,10 +56,10 @@
         "away": "12"
       },
       "gameTimeUTC": "2027-01-02T00:30Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 100,
+      "awayScore": 79,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
@@ -76,10 +76,10 @@
         "away": "20"
       },
       "gameTimeUTC": "2027-01-02T01:00Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 72,
+      "awayScore": 76,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
@@ -96,10 +96,10 @@
         "away": "6"
       },
       "gameTimeUTC": "2027-01-02T01:30Z",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 47,
+      "awayScore": 63,
       "espnCompleted": false,
-      "gameStatusText": "Scheduled",
+      "gameStatusText": "In Progress",
       "source": "ESPN schedule fallback"
     },
     {
